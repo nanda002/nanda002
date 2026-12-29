@@ -8,9 +8,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./panels-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./panels-light.svg">
-    <img src="./panels-dark.svg" width="100%" alt="About me, technical stack and selected engineering projects">
+    <source media="(prefers-color-scheme: dark)" srcset="./panels-dark-v2.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./panels-light-v2.svg">
+    <img src="./panels-dark-v2.svg" width="100%" alt="About me, technical stack and selected engineering projects">
   </picture>
 </div>
 
